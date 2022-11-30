@@ -30,7 +30,6 @@ The automatic group assignment described above requires specific groups to be cr
 
 ![site_admin_chaajaa1](https://user-images.githubusercontent.com/101792162/204719372-ec49d0de-a3a2-46c3-96f4-88c0e36bbfd2.png)
 
-
 ![siteadmin_chaajaa2](https://user-images.githubusercontent.com/101792162/204719454-b0743668-b2e9-498b-9a93-e56316c453db.png)
 
 ![site_adminchaajaa3](https://user-images.githubusercontent.com/101792162/204719500-9cead42c-1dc8-49f2-9969-fb108bc4fbeb.png)
@@ -43,7 +42,22 @@ Only users added to a site whitelist will be granted access to that site when lo
 1. In the Wagtail admin go to Settings > Site Settings
 2. use the dropdown on the top right to select the site to grant access to
 3. Scroll to the bottom of that page and add the new users Google Email address to "Allowed Emails"
-4. If your Google Client is still in Testing mode then ensure you add the new email address to the list of Test users in the GCP portal (see point 5 and 6 in [Google Auth setup](https://github.com/girleffect/ge-web/wiki/Admin-User-Management#google-auth-setup))
+4. If your Google Client is still in Testing mode then ensure you add the new email address to the list of Test users in the GCP portal.
 5. The user should now navigate to the site admin and try to log in with their Google Email account. Successful login will create their account and permissions can be further tweaked from there.
 
 ##Granting more access
+
+
+When a user logs in for the first time they will only have access to the content for the site they logged in on. To extent their access they must be granted more permissions.
+
+1. In the Wagtail admin go to Settings > Users
+2. Find the user you need to change and click "Edit" below their name (this button is only visible when hovering over the user in the list)
+3. Click on the "Roles" tab
+4. Click the checkbox for the permissions you want to grant them
+- Editor: grants access to add, edit and delete content across all sites
+- Moderator: grants access to moderate pages across the site (Note this is not comment moderation)
+- Administrator: grants access to absolutely everything (including the Django admin)
+5. Click "Save"
+
+![chaajaauser](https://user-images.githubusercontent.com/101792162/204720279-827f1021-f055-4ca6-badd-17c50df7b118.png)
+
