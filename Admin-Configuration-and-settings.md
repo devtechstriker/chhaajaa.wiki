@@ -27,10 +27,23 @@ The automatic group assignment described above requires specific groups to be cr
 - If the documents, images and media are separated into collections by site then ensure you choose the correct collection for each
 4. Submit the page by clicking "Add Group" at the bottom
 
-[[home/techstriker/Desktop/site_admin_chaajaa1.png]]
-[[ images/site_group_permissions.png ]]
-[[ images/site_group_permissions_2.png ]]
-[[ images/site_group_permissions_3.png ]]
-[[ images/site_group_permissions_4.png ]]
+
+![site_admin_chaajaa1](https://user-images.githubusercontent.com/101792162/204719372-ec49d0de-a3a2-46c3-96f4-88c0e36bbfd2.png)
 
 
+![siteadmin_chaajaa2](https://user-images.githubusercontent.com/101792162/204719454-b0743668-b2e9-498b-9a93-e56316c453db.png)
+
+![site_adminchaajaa3](https://user-images.githubusercontent.com/101792162/204719500-9cead42c-1dc8-49f2-9969-fb108bc4fbeb.png)
+
+
+## Adding a new user
+
+Only users added to a site whitelist will be granted access to that site when logging in via Google. New users will automatically be added to the [site name] Editors group for the site they have access to.
+
+1. In the Wagtail admin go to Settings > Site Settings
+2. use the dropdown on the top right to select the site to grant access to
+3. Scroll to the bottom of that page and add the new users Google Email address to "Allowed Emails"
+4. If your Google Client is still in Testing mode then ensure you add the new email address to the list of Test users in the GCP portal (see point 5 and 6 in [Google Auth setup](https://github.com/girleffect/ge-web/wiki/Admin-User-Management#google-auth-setup))
+5. The user should now navigate to the site admin and try to log in with their Google Email account. Successful login will create their account and permissions can be further tweaked from there.
+
+##Granting more access
