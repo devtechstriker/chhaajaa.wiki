@@ -1,7 +1,7 @@
 ## Overview
 
 
-Google Auth is used to enable users of the Wagtail admin to login with their Google email accounts. Documentation for the setup required for Google Auth is included here as well.
+User is used to enable users of the Wagtail admin pannel to login with their User accounts. Documentation for the setup required for Admin Pannel is included here as well.
 
 Having multiple sites in the same Wagtail instance means we only have one admin portal where all of the content is managed. However there are times where we would like to restrict content access to only the people working on that content.
 
