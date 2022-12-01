@@ -28,7 +28,7 @@ Frontend build process involves structuring django templates across all the Chaa
 block - generic apps files to be loaded via @include across any or all brand folders e.g.
 * `dir/templates/service/service_page.html` => `{% for concern in services %}...{% endfor %}`
 
-* ` dir/templates/blog/blog-page` => `{% for blog in article %}...{% endfor %}`
+* ` dir/templates/blog/blog-page/` => `{% for blog in article %}...{% endfor %}`
 
 * ` dir/templates/sahi_salah/sahi-slah-index/` => `{% for event in upcoming_event %}` `{% include "./sahi_salah/block/testinomial.html" %}...{% endfor %}`
 
