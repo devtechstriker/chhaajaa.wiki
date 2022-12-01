@@ -25,12 +25,14 @@ Website templates UI rebuild for the following brands:
 # TEMPLATES:
 Frontend build process involves structuring django templates across all the Chaajaa apps directories such as service,  sahi salah, blog, bak bakgang index, chaajaa (base directory), home, search - broken down into generic re-usable template files well as brand specific folder. e.g. dir/blog/templates
 
-block - generic sahi-salah  files to be loaded via @include across any or all brand folders e.g.
-dir/templates/blog/[brand-name]/blog_page.html => {% include "../block/faq_page.html" %}
+block - generic apps files to be loaded via @include across any or all brand folders e.g.
+* `dir/templates/service/service_page.html` => `{% for concern in services %}`...{% endfor %}`
 
-- dir/templates/sahi-salah/block/testimonials=> {% for event in upcomingevent %}{% include "./sahi_salah_index_page.html" %} ...{% endfor %}
- 
-Results = https://url//blog-page/
+* ` dir/templates/blog/blog-page` => `{% for blog in article %}...{% endfor %}`
+
+* ` dir/templates/sahi_salah/sahi-slah-index/` => `{% for event in upcoming_event %}` `{% include "./sahi_salah/block/testinomial.html" %}...{% endfor %}`
+
+**Results** = `https://url/blog/[blog-name]`
 
 ![blog1](https://user-images.githubusercontent.com/101792162/204727870-2c8432ff-53bc-4d7d-8913-fa7ec1a38312.png)
 
@@ -94,9 +96,6 @@ We import brand base style into a JS brand file.
 The webpack.config.js contains the js entry files for each brand.
 
 The bundler outputs files into dir/chaajaa/static/_dist folder - these files are loaded via the script tag inside dir/chaajaa/templates/base.html
-
-We have set a django content static path called STATIC_URL in order to get the asset directory as well as load the theme. slug string for each brand js file name. See dir/chaajaa/context_processors.py
-
 
 ## OTHER ASSETS
 **Images**:- The images live inside the dir/chaajaa/static/images and are broken down by brand name folders. Image icons, static background images are often compressed into 1 named "image sprite" and used css positioning so that we can optimize the loading of images. Read more https://css-tricks.com/css-sprites/
