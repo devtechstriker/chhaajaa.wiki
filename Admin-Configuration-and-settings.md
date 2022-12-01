@@ -1,6 +1,5 @@
 ## Overview
 
-
 User is used to enable users of the Wagtail admin pannel to login with their User accounts. Documentation for the setup required for Admin Pannel is included here as well.
 
 Having multiple sites in the same Wagtail instance means we only have one admin portal where all of the content is managed. However there are times where we would like to restrict content access to only the people working on that content.
@@ -37,7 +36,7 @@ The automatic group assignment described above requires specific groups to be cr
 Only User added to a site will be granted access to that site when logging in admin pannel. New users will automatically be added to the [site name] Editors group for the site they have access to.
 
 ## Create User Using Command:
-`python manage.py createsuperuser`
+ `python manage.py createsuperuser`
 
 1. In the Wagtail admin go to Settings > Site Settings
 2. use the dropdown on the top right to select the site to grant access to
@@ -46,8 +45,6 @@ Only User added to a site will be granted access to that site when logging in ad
 5. The user should now navigate to the site admin and try to log in with their admin pannel. Successful login will create their account and permissions can be further tweaked from there.
 
 ## Granting more access
-
-
 When a user logs in for the first time they will only have access to the content for the site they logged in on. To extent their access they must be granted more permissions.
 
 1. In the Wagtail admin go to Settings > Users
@@ -60,4 +57,3 @@ When a user logs in for the first time they will only have access to the content
 5. Click "Save"
 
 ![chaajaauser](https://user-images.githubusercontent.com/101792162/204720279-827f1021-f055-4ca6-badd-17c50df7b118.png)
-
