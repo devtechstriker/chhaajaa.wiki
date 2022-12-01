@@ -18,13 +18,11 @@ The automatic group assignment described above requires specific groups to be cr
 
 ## Creating a group
 
-
-
 1. In the Wagtail admin go to Settings > Groups > Add a group
 2. Name the group using the format "[site name] Editors"
 3. Check the permissions as per the screenshots below.
-- In the "Page Permissions" section ensure that you add all Root Pages relevant for the site you wish to grant access to.
-- If the documents, images and media are separated into collections by site then ensure you choose the correct collection for each
+   - In the "Page Permissions" section ensure that you add all Root Pages relevant for the site you wish to grant access to.
+   - If the documents, images and media are separated into collections by site then ensure you choose the correct collection for each
 4. Submit the page by clicking "Add Group" at the bottom
 
 
@@ -36,16 +34,18 @@ The automatic group assignment described above requires specific groups to be cr
 
 
 ## Adding a new user
+Only User added to a site will be granted access to that site when logging in admin pannel. New users will automatically be added to the [site name] Editors group for the site they have access to.
 
-Only users added to a site whitelist will be granted access to that site when logging in via Google. New users will automatically be added to the [site name] Editors group for the site they have access to.
+## Create User Using Command:
+`python manage.py createsuperuser`
 
 1. In the Wagtail admin go to Settings > Site Settings
 2. use the dropdown on the top right to select the site to grant access to
-3. Scroll to the bottom of that page and add the new users Google Email address to "Allowed Emails"
+3. Scroll to the bottom of that page and add the new users  by Username
 4. If your Google Client is still in Testing mode then ensure you add the new email address to the list of Test users in the GCP portal.
-5. The user should now navigate to the site admin and try to log in with their Google Email account. Successful login will create their account and permissions can be further tweaked from there.
+5. The user should now navigate to the site admin and try to log in with their admin pannel. Successful login will create their account and permissions can be further tweaked from there.
 
-##Granting more access
+## Granting more access
 
 
 When a user logs in for the first time they will only have access to the content for the site they logged in on. To extent their access they must be granted more permissions.
@@ -54,9 +54,9 @@ When a user logs in for the first time they will only have access to the content
 2. Find the user you need to change and click "Edit" below their name (this button is only visible when hovering over the user in the list)
 3. Click on the "Roles" tab
 4. Click the checkbox for the permissions you want to grant them
-- Editor: grants access to add, edit and delete content across all sites
-- Moderator: grants access to moderate pages across the site (Note this is not comment moderation)
-- Administrator: grants access to absolutely everything (including the Django admin)
+    - Editor: grants access to add, edit and delete content across all sites
+    - Moderator: grants access to moderate pages across the site (Note this is not comment moderation)
+    - Administrator: grants access to absolutely everything (including the Django admin)
 5. Click "Save"
 
 ![chaajaauser](https://user-images.githubusercontent.com/101792162/204720279-827f1021-f055-4ca6-badd-17c50df7b118.png)
