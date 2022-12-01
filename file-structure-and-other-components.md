@@ -26,7 +26,7 @@ Website templates UI rebuild for the following brands:
 Frontend build process involves structuring django templates across all the Chaajaa apps directories such as service,  sahi salah, blog, bak bakgang index, chaajaa (base directory), home, search - broken down into generic re-usable template files well as brand specific folder. e.g. dir/blog/templates
 
 block - generic apps files to be loaded via @include across any or all brand folders e.g.
-* `dir/templates/service/service_page.html` => `{% for concern in services %}`...{% endfor %}`
+* `dir/templates/service/service_page.html` => `{% for concern in services %}...{% endfor %}`
 
 * ` dir/templates/blog/blog-page` => `{% for blog in article %}...{% endfor %}`
 
