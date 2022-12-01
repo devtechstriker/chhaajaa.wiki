@@ -19,7 +19,7 @@ Dependency library versions are specified in `requirements.txt`. Whenever change
 Setup your local development environment using the steps below:
 ```
 python3 -m venv venv
-source ve/bin/activate 
+source venv/bin/activate 
 pip3 install -r requirements.txt
 ./manage.py migrate
 ./manage.py createsuperuser
