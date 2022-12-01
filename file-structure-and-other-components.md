@@ -60,7 +60,7 @@ In order for the blog to be site in menu homepage - a "site-in-menu-homepage" pr
 # CSS/JAVASCRIPT & OTHER ASSETS:
 
 ### Editing SCSS/JS:
-### Requirements - https://nodejs.org/en/download/
+**Requirements** - https://nodejs.org/en/download/
 
 node -v (Globally installed) npm -v (Globally installed) package.json
 
@@ -95,7 +95,7 @@ The webpack.config.js contains the js entry files for each brand.
 
 The bundler outputs files into dir/chaajaa/static/_dist folder - these files are loaded via the script tag inside dir/chaajaa/templates/base.html
 
-We have set a django content static path called STATIC_URL in order to get the asset directory as well as load the theme.slug string for each brand js file name. See dir/chaajaa/context_processors.py
+We have set a django content static path called STATIC_URL in order to get the asset directory as well as load the theme. slug string for each brand js file name. See dir/chaajaa/context_processors.py
 
 
 ## OTHER ASSETS
