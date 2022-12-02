@@ -20,7 +20,8 @@ Main Menu:
 * Home
 * Sahi-Salah
 * Search
-* Service
+* Service-Finder
+* Chaajaa Peshkash
 
 
 ![main-menu](https://user-images.githubusercontent.com/101792162/205280902-68f5a8b0-2dea-4de7-9dc1-ec96b40c4f86.png)
