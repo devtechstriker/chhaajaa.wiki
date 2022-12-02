@@ -14,6 +14,10 @@ To facilitate this, an Administrator needs to create user groups for each site a
 
 Main Menu is basically known as Nav Bar. In this we add the link to an internal the page And add link text may text which redirect us to the specific page. Add the new link of Main Menu using admin panel.
 
+Main Menu:
+
+
+
 
 
 ![main-menu](https://user-images.githubusercontent.com/101792162/205280902-68f5a8b0-2dea-4de7-9dc1-ec96b40c4f86.png)
@@ -24,6 +28,8 @@ Main Menu is basically known as Nav Bar. In this we add the link to an internal 
 
 ![main-menu3](https://user-images.githubusercontent.com/101792162/205280997-473dd361-5702-4bcd-9424-5ed6d44d11cb.png)
 
+
+![main_menu4](https://user-images.githubusercontent.com/101792162/205281322-bf40a0f2-b520-4661-8508-bc54d424d93a.png)
 
 
 ## Adding User groups
