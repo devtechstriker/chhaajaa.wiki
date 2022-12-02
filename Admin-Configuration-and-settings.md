@@ -10,11 +10,17 @@ To facilitate this, an Administrator needs to create user groups for each site a
 
 *<sub>Note: users with the Editor or Administrator role will always be able to see content for all sites, even if they are not in the site whitelist. Any users that were added with either of these roles before the Site Editor groups were added will still have access to all content. These roles will need to be removed from them to restrict their access.</sub>
 
-# Main Menu
+## Main Menu
 
 Main Menu is basically known as Nav Bar. In this we add the link to an internal the page And add link text may text which redirect us to the specific page. Add the new link of Main Menu using admin panel.
 
 Main Menu:
+
+* Blog
+* Home
+* Sahi-Salah
+* Search
+* Service
 
 
 
