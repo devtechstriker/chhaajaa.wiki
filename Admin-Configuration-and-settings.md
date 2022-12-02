@@ -12,7 +12,7 @@ To facilitate this, an Administrator needs to create user groups for each site a
 
 ## Main Menu
 
-Main Menu is basically known as Nav Bar. In this we add the link to an internal the page And add link text may text which redirect us to the specific page. Add the new link of Main Menu using admin panel.
+Main Menu is basically known as Nav Bar. In this we add the link to an internal page And add link text may text which redirect us to the specific page. Add the new link of Main Menu using admin panel.
 
 Main Menu:
 
