@@ -8,10 +8,10 @@
 You can replace the home page with another page from settings>sites.
 
 ### 1. Home Page:
-This page is the Landing page and Home Page. All the tabs include the Navigation bar. For example (Blogs, Service Finder, Sahi-Salah, Chaajaa-Pashkash), etc. The Home Page model is the relation to the Blog Page, ServiceFinder and Sahi-Salah Pages. Query sets and filters to model data are defined on separate pages. Hyperlinks have been created in this, due to which we can access the separate page.
+This page is the Landing page and Home Page. All the pages include the Navigation bar. For example (Blogs, Service Finder, Sahi-Salah, Chaajaa-Pashkash), etc. The Home Page model is the relation to the Blog Page, ServiceFinder and Sahi-Salah Pages. Query sets and filters to model data are defined on separate pages. Hyperlinks have been created in this, due to which we can access the separate page.
 
 ### 2. Service-Finder Page:
-Service -Finder Page is used to concern our problems. And they provide the solution. Create the snippet and add the different types of models to the relationship between the ServicePage and filter the data using Tags, Categories, and Locations.
+Service-Finder page provides Online Consultation for SRH issues. Create the snippet and add the different types of models to the relationship between the ServicePage and filter the data using Tags, Categories, and Locations.
 
 ### 3. Blog Page:
 Chaajaa's make focus is on their blogs. So, we have a blog index page under which we can add pages blog. Viewers can visit and read the content in the language of their choice. Currently, we have added a blog in both English and Hindi. We have also added support for searching and filtering. In the blog, we have added embedded videos, social media links, and references so that we can read and understand the blog well.
