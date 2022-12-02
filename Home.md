@@ -36,11 +36,11 @@ Static files are stored in the container, therefore `./manage.py collectstatic` 
 ## Testing
 We encourage unit tests to be written for any custom functionality.
 Standard Django testing frameworks are used to run unit tests on the code.
-Github Actions automatically runs the tests on any new commits (https://github.com/girleffect/ge-web/blob/main/.github/workflows/test.yml)
+Github Actions automatically runs the tests on any new commits (https://github.com/devtechstriker/chhaajaa/blob/master/docker-compose.yml)
 
 Run tests locally with:
 ```
-./manage.py test --settings=geweb.settings.base
+./manage.py test --settings=chaajaa.settings.base
 ```
 
 Github Actions also runs linting tools in the test workflow to encourage good-quality code and the test run will fail if the code doesn't meet generally accepted standards.
