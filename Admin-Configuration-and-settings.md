@@ -19,7 +19,6 @@ Main Menu:
 * Blog
 * Home
 * Sahi-Salah
-* Search
 * Service-Finder
 * Chaajaa Peshkash
 
