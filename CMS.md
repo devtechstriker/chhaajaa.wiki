@@ -8,17 +8,17 @@
 You can replace the home page with another page from settings>sites.
 
 ### 1. Home Page:
-This page is the Landing page and Home Page. All the pages include the Navigation bar. For example (Blogs, Service Finder, Sahi-Salah, Chaajaa-Pashkash), etc. The Home Page model is the relation to the Blog Page, ServiceFinder and Sahi-Salah Pages. Query sets and filters to model data are defined on separate pages. Hyperlinks have been created in this, due to which we can access the separate page.
+This page is the Landing page and Home Page. All the pages include the navigation bar - Blogs, Service Finder, Sahi-Salah, Chaajaa-Pashkash, etc. The Home Page model has a relation to the Blog Page, ServiceFinder and Sahi-Salah Pages. 
+Query sets and filters to model data are defined on separate pages. Hyperlinks have been created to access the pages.
 
 ### 2. Service-Finder Page:
-Service-Finder page provides Online Consultation for SRH issues. Create the snippet and add the different types of models to the relationship between the ServicePage and filter the data using Tags, Categories, and Locations.
+The Service-Finder page provides Online Consultation for SRH issues. Create the snippet and add the different types of models to the relationship between the Service page and filter the data using Tags, Categories, and Locations.
 
 ### 3. Blog Page:
-Chaajaa's make focus is on their blogs. So, we have a blog index page under which we can add pages blog. Viewers can visit and read the content in the language of their choice. Currently, we have added a blog in both English and Hindi. We have also added support for searching and filtering. In the blog, we have added embedded videos, social media links, and references so that we can read and understand the blog well.
+Chaajaa's main focus is on their blogs. The blog has one main index page under which we can add multiple blogs (parent with many children). Currently, we can add blogs and view blogs in both English and Hindi. We have also added support for search and filtering to the blog posts. Blogs contain text, images, embedded videos, social media links, and references to external articles.
 
 ### 4. Sahi- Salah Page:
-Sahi Salah Page is adding the banner images and on the banner images to add the Notify button go to the Social Media.
-Sahi Salah Page is basically used to add the Event using UpcomingEventPage.User Perform the CURD operation of the admin panel or Create the Upcoming and Past Events using Sahi -Salah Page. We also have sections for Testimonials and FAQs.
+Sahi Salah Page contains information about upcoming events hosted on Chaajaa. The page has a banner with a 'Notify' button which can be set to an external link, testimonials, and FAQ sections. Add events using the 'Upcoming Events article' child page under the 'Sahi Salah index page'.
 
 ### 5. Chhaajaa Peshkash:
-We have Bol Behen and Bak Bak Gang under this. We have added separate sections for each type of content. We also added support for social media platforms such as Facebook, Youtube, Whatsapp .etc. Viewers can visit other platforms to explore us. Apart from this, we have added separate testimonials and faq sections for each page.
+We have Bol Behen and Bak Bak Gang under this. We have added separate sections for each type of content. We have also added support for social media platforms such as Facebook, Youtube, Whatsapp .etc. Apart from this, we have added separate testimonials and faq sections for each page.
