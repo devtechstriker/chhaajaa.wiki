@@ -23,9 +23,6 @@ Main Menu:
 * Service
 
 
-
-
-
 ![main-menu](https://user-images.githubusercontent.com/101792162/205280902-68f5a8b0-2dea-4de7-9dc1-ec96b40c4f86.png)
 
 
@@ -36,6 +33,12 @@ Main Menu:
 
 
 ![main_menu4](https://user-images.githubusercontent.com/101792162/205281322-bf40a0f2-b520-4661-8508-bc54d424d93a.png)
+
+
+# Redirect
+
+
+![redirect](https://user-images.githubusercontent.com/101792162/205291340-5272fc87-4fd7-418c-85eb-f5015958871c.png)
 
 
 ## Adding User groups
