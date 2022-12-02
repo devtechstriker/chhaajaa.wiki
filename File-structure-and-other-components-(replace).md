@@ -72,7 +72,7 @@ List of these snippets are:
 
 
 ## OTHER ASSETS
-**Media**:- The images live inside the `dir/chaajaa/static/media in the project directory. We have used wagtail feature to compress the image quality and Redis servers for caching images and large data for making quick responses.
+**Media**:- The images live inside the `dir/chaajaa/static/media` in the project directory. We have used wagtail feature to compress the image quality and Redis servers for caching images and large data for making quick responses.
 
 
 **Static**:- We have used CDN for most of the static files just to reduce the response time and kept it updated with the latest versions.
