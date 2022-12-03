@@ -30,7 +30,7 @@ We have configurations related to deployment and application services:
   * Chaajaa Peshkash or sub-page (bol- behen, bak-bak gang)
   * Sahi Salah Page
 
-# TEMPLATES:
+# Templates
 The frontend build process involves structuring django templates across all the Chaajaa apps directories such as service,  sahi salah, blog, bak bakgang index, chaajaa (base directory), home, search. Each app has its own templates, models, and views.
 
 We have drilled down the naming convention of templates in such a way that, it could be easy to understand at first sight. For example, we have blog_index_page.html and blog_page.html. As the name specifies that the blog list is available on blog_index_page.html and so as the blog_page. We have tried to use a very less amount of shared code in these templates so that it can be easy to enhance more features without altering any other component or page structure.
@@ -43,9 +43,8 @@ As the naming convention goes by, we have also kept the structure of URLs as suc
 
 ![blog2](https://user-images.githubusercontent.com/101792162/204727944-4f0d5719-c6f0-46e5-ab75-e7b65da36872.png)
 
-# CMS:
 
-## General Rules:
+# CMS
 
 The Home page is the root page of the page tree. You can change home view by settings>site.
 
