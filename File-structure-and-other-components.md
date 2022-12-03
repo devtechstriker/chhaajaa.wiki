@@ -61,7 +61,7 @@ To show or link pages in the menu section, you need to  add that page and check 
 
 ![sitemenu](https://user-images.githubusercontent.com/101792162/204730190-012e1f2a-616b-40dd-804f-c4f527c10e2f.png)
 
-**Snippet**
+**Snippet**: 
 We have used the snippets model for extra data which can be used globally by any app or view service.
 List of these snippets are:
 * Concerns
