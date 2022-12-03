@@ -29,7 +29,7 @@ pip3 install -r requirements.txt
 **We strongly recommend doing peer code reviews**. Create a new branch for any active development and then open a Pull Request in order to review it (and allow tests to run) before merging it into Main.
 
 ### Front End Development
-You need to keep the ./chajaa/static and ./static directories in sync. So, you need manually, update the files in both directories to make it work on the production.
+You need to keep the ./chajaa/static and ./static directories in sync. You need to manually update the files in both directories to make it work on the production.
 
 Static files are stored in the container, therefore `./manage.py collectstatic` is run during the Docker build rather than at runtime.
 
