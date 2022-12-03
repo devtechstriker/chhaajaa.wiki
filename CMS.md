@@ -2,14 +2,15 @@
 1. Pages follow a tree-like structure where the home is the root page followed by other child pages.
    For example, home>blog>blog detail page.
 2. Each page is split into sections to add and show relative content.
-3. We have tried to keep the field options, so we can show or add content accordingly.
+3. We have tried to keep the field optional, so we can show or add content accordingly.
 4. All the styling of the pages is managed in .css files(custom.css, chaajaa.css .etc) in the '/static/css' directory.
 
 You can replace the home page with another page from settings>sites.
 
+## Pages
+
 ### 1. Home Page:
-This page is the Landing page and Home Page. All the pages include the navigation bar - Blogs, Service Finder, Sahi-Salah, Chaajaa-Pashkash, etc. The Home Page model has a relation to the Blog Page, ServiceFinder and Sahi-Salah Pages. 
-Query sets and filters to model data are defined on separate pages. Hyperlinks have been created to access the pages.
+This page is the Landing page or Home Page. This is also the root page where all the subpages get connected. This page contains content from the home page along with other pages (blog, service finder, faq, testimonials. etc) and snippet models.
 
 ### 2. Service-Finder Page:
 The Service-Finder page provides Online Consultation for SRH issues. Create the snippet and add the different types of models to the relationship between the Service page and filter the data using Tags, Categories, and Locations.
