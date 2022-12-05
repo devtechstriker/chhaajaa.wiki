@@ -56,7 +56,7 @@ The Home page is the root page of the page tree. You can change the home view by
 
 **Site Menu**
 
-To show or link pages in the menu section, you need to  add that page and check this option to make it visible on chhaajaa.com
+To show or link pages in the menu section, you need to  add that page and check this option to make it visible on [chhaajaa.com](https://chhaajaa.com/)
 
 ![sitemenu](https://user-images.githubusercontent.com/101792162/204730190-012e1f2a-616b-40dd-804f-c4f527c10e2f.png)
 
