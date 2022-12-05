@@ -13,7 +13,7 @@ We have configurations related to deployment and application services:
 * nginx
 * gunicron
 
-**Media and Static directories**: We are using AWS for images and media storage, but for local or dev environments, you can access these directories. A point to note here is that we have two directories for static files {PROJECT_DIR}/static and {PROJECT_DIR}/chajaa/static, so whenever you make any css or javascript changes than make sure you sync the all files in these directories.
+**Media and Static directories**: We are using AWS for images and media storage, but for local or dev environments, you can access these directories. A point to note here is that we have two directories for static files {PROJECT_DIR}/static and {PROJECT_DIR}/chajaa/static, so whenever you make any CSS or javascript changes then make sure you sync the all files in these directories.
 * media 
 * static 
 
@@ -46,7 +46,7 @@ As the naming convention goes by, we have also kept the structure of URLs as suc
 
 # CMS
 
-The Home page is the root page of the page tree. You can change home view by settings>site.
+The Home page is the root page of the page tree. You can change the home view by settings>site.
 
 ![homerootpage](https://user-images.githubusercontent.com/101792162/204728845-234fd7c7-0542-4635-b390-63a5a6144208.png)
 
@@ -62,7 +62,7 @@ To show or link pages in the menu section, you need to  add that page and check 
 
 **Snippet**: 
 We have used the snippets model for extra data which can be used globally by any app or view service.
-List of these snippets are:
+A list of these snippets are:
 * Concerns
 * Categories
 * Locations
@@ -71,7 +71,7 @@ List of these snippets are:
 
 
 ## OTHER ASSETS
-**Media**:- The images live inside the `dir/chaajaa/static/media` in the project directory. We have used wagtail feature to compress the image quality and Redis servers for caching images and large data for making quick responses.
+**Media**:- The images live inside the `dir/chaajaa/static/media` in the project directory. We have used the wagtail feature to compress the image quality and Redis servers for caching images and large data for making quick responses.
 
 
 **Static**:- We have used CDN for most of the static files just to reduce the response time and kept it updated with the latest versions.
