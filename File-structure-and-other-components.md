@@ -13,7 +13,7 @@ We have configurations related to deployment and application services:
 * nginx
 * gunicron
 
-**Media and Static directories**: We are using AWS for images and media storage, but for local or dev environments, you can access these directories. A point to note here is that we have two directories for static files {PROJECT_DIR}/static and {PROJECT_DIR}/chajaa/static, so whenever you make any CSS or javascript changes then make sure you sync the all files in these directories.
+**Media and Static directories**: We are using AWS for images and media storage, but for local or dev environments, you can access these directories. A point to note here is that we have two directories for static files `{PROJECT_DIR}/static` and `{PROJECT_DIR}/chajaa/static`, so whenever you make any CSS or javascript changes then make sure you sync the all files in these directories.
 * media 
 * static 
 
