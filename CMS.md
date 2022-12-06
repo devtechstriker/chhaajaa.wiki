@@ -22,4 +22,4 @@ Chaajaa's main focus is on their blogs. The blog has one main index page under w
 Sahi Salah Page contains information about upcoming events hosted on Chaajaa. The page has a banner with a 'Notify' button which can be set to an external link, testimonials, and FAQ sections. Add events using the 'Upcoming Events article' child page under the 'Sahi Salah index page'.
 
 ### 5. Chhaajaa Peshkash:
-We have Bol Behen and Bak Bak Gang under this. We have added separate sections for each type of content. We have also added support for social media platforms such as Facebook, Youtube, Whatsapp .etc. A part from this, we have added separate testimonials and faq sections for each page.
+We have Bol Behen and Bak Bak Gang under this. We have added separate sections for each type of content. We have also added support for social media platforms such as Facebook, Youtube, Whatsapp etc. A part from this, we have added separate testimonials and faq sections for each page.
